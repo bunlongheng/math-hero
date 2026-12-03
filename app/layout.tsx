@@ -13,7 +13,7 @@ const url = "https://math-hero-bheng.vercel.app";
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0b1120",
+  themeColor: "#090a0f",
 };
 
 export const metadata: Metadata = {
